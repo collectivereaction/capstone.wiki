@@ -27,3 +27,30 @@ Thurs | 9:00 - 10:00, 12:00 - 13:00, 18:00 - 21:00
 Fri | 9:00 - 13:00, 15:00 - 21:00
 Sat | all day
 Sun | all day
+
+
+Hailee Thomas
+-----------
+
+#### Background
+
+I have completed an internship at Intel that focused in test automation, code cleanup and review, and quality assurance pertaining to drivers for 3D TVs and the PlayStation 3. I am currently employed as a an IT Student Manager at ASU and have worked on many aspects of IT such as security, policy, ease-of-access, servicing, and troubleshooting unique problems.
+
+#### Strengths
+
+Writing in many languages including C/C++ and Java, game development, debugging, troubleshooting, learning new languages and programming techniques, leadership roles, quality assurance, automation, testing, problem solving, databases, implementation of functional and non-functional requirements, software documentation.
+
+#### Weaknesses
+
+Lacking professional software development experience, quiet speaker, could improve on code documentation and organization.
+
+#### Availability
+Day | Hours
+--- | ---
+Mon | 19:30 - 21:00
+Tues | 17:00 - 21:00 (flexible mornings)
+Wed | 19:30 - 21:00
+Thurs | 17:00 - 21:00 (flexible mornings)
+Fri | 15:00 - 21:00 (flexible mornings)
+Sat | all day
+Sun | all day
