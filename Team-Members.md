@@ -29,12 +29,13 @@ Sat | all day
 Sun | all day
 
 
+-----------
 Hailee Thomas
 -----------
 
 #### Background
 
-I have completed an internship at Intel that focused in test automation, code cleanup and review, and quality assurance pertaining to drivers for 3D TVs and the PlayStation 3. I am currently employed as a an IT Student Manager at ASU and have worked on many aspects of IT such as security, policy, ease-of-access, servicing, and troubleshooting unique problems.
+I have completed an internship at Intel that focused in test automation, code cleanup and review, and quality assurance pertaining to drivers for 3D TVs and the PlayStation 3. I am currently employed as an IT Student Manager at ASU and have worked on many aspects of IT such as security, policy, ease-of-access, servicing, and troubleshooting unique problems.
 
 #### Strengths
 
