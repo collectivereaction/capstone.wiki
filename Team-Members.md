@@ -1,5 +1,33 @@
-Jacob Ward - XXX
+Jacob Ward (@jwward2)
+-----------
 
+![jacob](https://avatars1.githubusercontent.com/u/7114437?v=3&s=460)
+
+#### Background
+
+I have worked for the National Institute of Standards and Technology for the past three years as an undergraduate research assistant while pursuing my B.S degrees in physics and computer science. My work has focused on experimental observations of atomic spectra and has involved the use of Mathematica, Matlab, C, and Fortran.
+
+#### Strengths
+ 
+Data analysis, data visualization, computational modelling, Mathematica, Matlab, C/C++
+
+#### Weaknesses
+
+Limited in-person availability during the week and limited experience with web-development tools
+
+#### Availability
+Day | Hours
+--- | ---
+Mon | 15:00 - 18:00
+Tues | 9:00 - 10:00, 12:00 - 16:00
+Wed | 15:00 - 18:00
+Thurs | 9:00 - 10:00, 12:00 - 16:00
+Fri | 9:00 - 13:00
+Sat | all day
+Sun | all day
+
+
+-----------
 Jake Pruitt (@jakepruitt)
 -----------
 
