@@ -33,7 +33,7 @@ Sun | all day
 Hailee Thomas
 -----------
 
-![hailee](https://avatars1.githubusercontent.com/u/11532079?v=3&u=d66be39572085b4ccfa70fffdc5dd7fb39fde286&s=140)
+![hailee](https://avatars0.githubusercontent.com/u/11532079?v=3&s=460)
 
 #### Background
 
