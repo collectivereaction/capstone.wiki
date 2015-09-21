@@ -33,6 +33,8 @@ Sun | all day
 Hailee Thomas
 -----------
 
+![hailee](https://avatars0.githubusercontent.com/u/11532079?v=3&s=460)
+
 #### Background
 
 I have completed an internship at Intel that focused in test automation, code cleanup and review, and quality assurance pertaining to drivers for 3D TVs and the PlayStation 3. I am currently employed as an IT Student Manager at ASU and have worked on many aspects of IT such as security, policy, ease-of-access, servicing, and troubleshooting unique problems.
